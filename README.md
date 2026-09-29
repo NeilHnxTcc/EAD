@@ -1,8 +1,6 @@
 # Evidence-Aligned Multimodal On-Policy Self-Distillation for Fine-Grained Visual Understanding
 
-**Nanxing Hu · Qiwei Yan · Jinchao Zhang · Guoliang Kang**
-
-[Paper](https://arxiv.org/abs/2609.34672) · [PDF](https://arxiv.org/pdf/2609.34672) · [Results](#results) · [Setup](#setup) · [Training](#training) · [Evaluation](#evaluation) · [Citation](#citation)
+[Paper](https://arxiv.org/abs/2609.34672) · [Results](#results) · [Setup](#setup) · [Training](#training) · [Evaluation](#evaluation) · [Citation](#citation)
 
 Code for **Evidence-Aligned multimodal on-policy self-Distillation (EAD)**,
 with training and evaluation support for Qwen3.5-4B and Qwen3.5-9B.
