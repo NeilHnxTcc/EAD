@@ -53,8 +53,8 @@ Download the base model into a local Hugging Face model directory:
 
 | Base model | Example local directory | Configuration |
 | --- | --- | --- |
-| [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | `/models/Qwen3.5-4B` | [4b.yaml](ead/configs/4b.yaml) |
-| [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | `/models/Qwen3.5-9B` | [9b.yaml](ead/configs/9b.yaml) |
+| [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | `/models/Qwen3.5-4B` | 
+| [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | `/models/Qwen3.5-9B` |
 
 Training uses [Vision-OPD-6K](https://huggingface.co/datasets/yuanqianhao/Vision-OPD-6K).
 Prepare the red-box image, official crop, **clean original image and bbox metadata**
