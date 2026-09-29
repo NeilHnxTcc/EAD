@@ -1,0 +1,6 @@
+{
+  "upstream": "https://github.com/VisionOPD/Vision-OPD",
+  "commit": "c2e345fcab10c806ba83e2ec6e1e246d73e7aba2",
+  "license": "Apache-2.0",
+  "recipe": "Force-The / Student-mask / EMA-crop / positive Fisher cosine / seq-mean-token-mean"
+}

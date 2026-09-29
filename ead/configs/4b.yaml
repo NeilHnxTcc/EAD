@@ -1,0 +1,2 @@
+# The algorithm and resource recipe are identical; model weights are explicit CLI input.
+ead_model_size: 4b

@@ -1,0 +1,22 @@
+runtime:
+  vllm: 0.28.0
+server:
+  dtype: bfloat16
+  tensor_parallel_size: 8
+  gpu_memory_utilization: 0.85
+  max_model_len: 131072
+  max_num_batched_tokens: 32768
+  max_num_seqs: 64
+  enable_chunked_prefill: true
+  enable_prefix_caching: false
+  enforce_eager: false
+  seed: 42
+  additional_config:
+    gdn_prefill_backend: triton
+request:
+  temperature: 0
+  max_tokens: 8192
+  seed: 42
+  chat_template_kwargs:
+    enable_thinking: false
+parallel_workers: 256

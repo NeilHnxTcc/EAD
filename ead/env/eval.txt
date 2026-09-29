@@ -1,0 +1,9 @@
+# Separate Linux/CUDA environment; local +cu129 builds were used historically.
+# Resolve CUDA wheels for the deployment platform; do not upgrade the training env.
+vllm==0.28.0
+openai==2.24.0
+omegaconf==2.3.0
+Pillow==12.0.0
+numpy==1.26.4
+pandas==2.3.3
+mathruler==0.1.0
