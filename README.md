@@ -39,28 +39,28 @@ EAD compares the teacher correction `q_t - p_t` with the evidence-restoration
 direction `p_t - n_t`. Following the local second-order geometry of JS divergence,
 both use the same normalization:
 
-$$
+```math
 u_t^{\mathrm{corr}}=\frac{q_t-p_t}{\sqrt{\max(p_t,\epsilon)}},
 \qquad
 u_t^{\mathrm{evid}}=\frac{p_t-n_t}{\sqrt{\max(p_t,\epsilon)}}.
-$$
+```
 
 Their clipped cosine determines the supervision weight:
 
-$$
-w_t=\max\!\left(\cos(u_t^{\mathrm{corr}},u_t^{\mathrm{evid}}),0\right).
-$$
+```math
+w_t=\max\left(\cos(u_t^{\mathrm{corr}},u_t^{\mathrm{evid}}),0\right).
+```
 
 Aligned corrections receive larger weights; opposing corrections receive zero.
 The crop Teacher remains the target of the sequence-averaged JS objective:
 
-$$
-\mathcal L_{\mathrm{EAD}}
+```math
+\mathcal{L}_{\mathrm{EAD}}
 =\frac{1}{B}\sum_{i=1}^{B}\frac{1}{T_i}
-\sum_{t\in\mathcal E_i}
-\operatorname{sg}(w_{it})\,
-JS\!\left(\operatorname{sg}(q_{it}),p_{it}\right).
-$$
+\sum_{t\in\mathcal{E}_i}
+\mathrm{sg}(w_{it}) \cdot
+\mathrm{JS}\left(\mathrm{sg}(q_{it}),p_{it}\right).
+```
 
 Here `sg` denotes stop-gradient, `B` is the number of responses, and `E_i`
 contains the `T_i` eligible response positions.
