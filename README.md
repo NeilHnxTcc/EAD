@@ -72,25 +72,38 @@ compression, numerical handling and the training loss integration.
 
 ## Results
 
-The following scores (%) are reported in **Tables 1 and 5 of the
-[paper](https://arxiv.org/pdf/2609.34672)**. At each model scale, post-training
-methods use the same backbone and training data for one epoch, with evaluation
-on the final checkpoint.
+Fine-grained visual understanding results (%) from **Table 1 of the
+[paper](https://arxiv.org/pdf/2609.34672)**, evaluated with a single forward pass.
+At each model scale, post-training methods use the same backbone and training
+data for one epoch, with evaluation on the final checkpoint.
+**Avg.** is the unweighted mean over the six benchmarks; **MME-EN** and
+**MME-CN** denote MME-RealWorld EN and CN. Best results within each model scale
+are shown in **bold**.
 
-| Method | 4B Fine-6 | 4B Holdout-4 | 9B Fine-6 | 9B Holdout-4 |
-| --- | ---: | ---: | ---: | ---: |
-| Vanilla | 69.33 | **82.33** | 74.84 | 84.70 |
-| GRPO | 75.50 | 80.25 | 74.25 | 82.74 |
-| Vision-OPD | 74.70 | 80.49 | 77.38 | 82.91 |
-| OPD-V | 74.86 | 80.55 | 76.66 | 82.11 |
-| VAD | 76.90 | 81.89 | 77.78 | **84.99** |
-| **EAD (Ours)** | **77.53** | 82.01 | **78.66** | 84.39 |
+### Qwen3.5-4B results
 
-**Fine-6** averages V*Bench, ZoomBench, HRBench-4K, HRBench-8K and
-MME-RealWorld EN/CN. **Holdout-4** averages MMVP, CV-Bench, MMStar and POPE.
-EAD improves Fine-6 over Vision-OPD by **2.83 points at 4B** and **1.28 points
-at 9B**, while largely preserving the base models' average held-out performance.
-These are aggregate gains, not a claim of winning every benchmark.
+| Method | V*Bench | ZoomBench | HRBench-4K | HRBench-8K | MME-EN | MME-CN | Avg. |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Vanilla | 82.20 | 48.76 | 86.12 | 79.62 | 58.81 | 60.44 | 69.33 |
+| GRPO | 86.91 | 58.93 | 84.50 | 79.38 | 72.49 | 70.78 | 75.50 |
+| Vision-OPD | 87.43 | 59.76 | 80.62 | 80.25 | 70.77 | 69.38 | 74.70 |
+| OPD-V | 87.43 | 58.93 | 83.75 | 80.12 | 70.12 | 68.80 | 74.86 |
+| VAD | 91.10 | 60.71 | 85.50 | 81.25 | **72.75** | 70.07 | 76.90 |
+| **EAD (Ours)** | **91.62** | **60.83** | **86.38** | **82.88** | 72.39 | **71.10** | **77.53** |
+
+### Qwen3.5-9B results
+
+| Method | V*Bench | ZoomBench | HRBench-4K | HRBench-8K | MME-EN | MME-CN | Avg. |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Vanilla | 89.01 | 53.49 | 85.38 | 81.88 | 71.83 | 67.47 | 74.84 |
+| GRPO | 89.53 | 57.51 | 84.75 | 81.62 | 66.47 | 65.59 | 74.25 |
+| Vision-OPD | 89.53 | **66.04** | 85.62 | 82.38 | 71.11 | 69.61 | 77.38 |
+| OPD-V | 90.05 | 62.25 | 82.75 | 82.62 | 71.65 | 70.63 | 76.66 |
+| VAD | 91.10 | 61.42 | 87.62 | 84.12 | 72.32 | 70.07 | 77.78 |
+| **EAD (Ours)** | **93.19** | 62.01 | **88.62** | **84.62** | **72.46** | **71.07** | **78.66** |
+
+EAD improves the six-benchmark average over Vision-OPD by **2.83 points at 4B**
+and **1.28 points at 9B**.
 
 ### Concentrated supervision
 
