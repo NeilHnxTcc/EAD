@@ -51,8 +51,8 @@ not establish compatibility of a disabled acceleration kernel.
 
 Download the base model into a local Hugging Face model directory:
 
-| Base model | Example local directory | Configuration |
-| --- | --- | --- |
+| Base model | Example local directory | 
+| --- | --- | 
 | [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | `/models/Qwen3.5-4B` | 
 | [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | `/models/Qwen3.5-9B` |
 
